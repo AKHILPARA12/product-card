@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #a7b7c7, #607d8b);
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-3d {
+    width: 300px;
+    height: 400px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    /* KEY: Establish 3D space for children */
+    transform-style: preserve-3d;
+    transition: transform 0.1s ease-out; /* Smooth movement */
+    padding: 20px;
+    cursor: grab;
+}
+
+.card-image {
+    height: 200px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    /* Simulate an image (replace with actual image later) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    color: #666;
+}
+
+.card-details h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.card-details button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
